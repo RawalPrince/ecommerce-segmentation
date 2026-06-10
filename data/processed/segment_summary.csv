@@ -1,0 +1,5 @@
+segment,customers,avg_recency,avg_frequency,avg_monetary,total_revenue,revenue_pct,customer_pct
+High Value,2417,238.99,1.01,1161.11,2806407.31,18.2,2.6
+Lost Customers,37448,387.21,1.0,133.51,4999786.46,32.4,40.1
+Loyal Customers,2772,219.96,2.11,289.68,802993.66,5.2,3.0
+Recent Buyers,50720,127.81,1.0,134.33,6813274.34,44.2,54.3
